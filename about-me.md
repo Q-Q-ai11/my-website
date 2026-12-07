@@ -63,6 +63,13 @@ print("Hello, World!")
 - [ ] 制作个人网站
 - [ ] 部署网站到服务器
 
+## 本周新学的技能
+
+- Git 版本控制基础
+- git init / add / commit / log / diff
+
+
+
 
 
 
